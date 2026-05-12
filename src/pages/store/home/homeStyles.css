@@ -1,0 +1,102 @@
+/* --- SIDEBAR & CATEGORÍAS --- */
+.sidebar {
+  width: 200px;
+}
+.sidebar__title {
+  /* Iguala la altura del buscador y alinea el contenido debajo */
+  height: 48px;
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--color-gris);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+.sidebar__list {
+  list-style: none;
+}
+/* El estilo de cada "item" de categoría */
+.sidebar__list li {
+  margin-bottom: 0.5rem;
+}
+/* El link inyectado por JS */
+.sidebar__list li a {
+  display: flex;
+  padding: 0.8rem 1rem;
+  text-decoration: none;
+  color: var(--color-texto);
+  background-color: var(--color-blanco);
+  border-radius: 8px;
+  transition: 0.3s ease;
+  font-weight: 500;
+  border: 1px solid transparent;
+}
+/* Efecto Hover al el mouse */
+.sidebar__list li a:hover {
+  background-color: var(--color-hover); /* Un naranja muy clarito */
+  color: var(--color-primario);
+}
+/* MAIN */
+.main-container {
+  display: flex;
+  padding: 2rem 5%;
+  flex: 1;
+  gap: 40px;
+  align-items: flex-start;
+}
+.search__input {
+  width: 280px;
+  padding: 15px 25px;
+  border-radius: 20px;
+  border: 1px solid var(--color-borde);
+  margin-bottom: 1.5rem; /* Igualado al margin-bottom de categorias */
+}
+.mensaje-error {
+  color: var(--color-focus);
+  width: 100%;
+  text-align: center;
+}
+.products__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+/* Estilo para cada producto que se inyecta */
+.product-card {
+  background-color: var(--color-blanco);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra el contenido dentro de la tarjeta */
+  text-align: center;
+}
+.product-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+.product-card h3 {
+  margin: 1rem;
+}
+.product-card__button {
+  display: flex;
+  padding: 0.8rem 1rem;
+  margin: 1rem;
+  background-color: var(--color-hover); /* naranja muy clarito */
+  color: var(--color-primario);
+  border-radius: 10px;
+  transition: 0.3s ease;
+  font-weight: 800;
+  border: 1px solid;
+}
+.product-card__button:hover {
+  color: var(--color-blanco);
+  background-color: var(--color-focus);
+}
